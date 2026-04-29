@@ -33,7 +33,7 @@ if "generated_sql" in st.session_state:
         try:
             response = requests.post(
                 "http://127.0.0.1:8000/execute_sql/",
-                json={"sql": st.session_state["generated_sql"]}   # ✅ FIXED
+                json={"sql": st.session_state["generated_sql"]}   
             )
             response.raise_for_status()
 
